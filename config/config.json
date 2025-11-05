@@ -1,0 +1,9 @@
+{
+  "development": {
+    "username": "postgres",
+    "password": "payco_secure_pass",
+    "database": "payco_db",
+    "host": "localhost",
+    "dialect": "postgres"
+  }
+}
